@@ -1,8 +1,8 @@
 # Financy plugin for Grok
 
-Read-only access to your Israeli bank and credit-card data — balances,
-transactions and categories — from Grok Bot and Grok Build, through the hosted
-[Financy](https://open-finance.ai) MCP server.
+Your Israeli bank and credit-card data — balances, transactions and
+categories — in Grok Bot and Grok Build, through the hosted
+[Financy](https://open-finance.ai) MCP server. Bank access is read-only.
 
 The plugin bundles:
 
@@ -43,12 +43,13 @@ Two ready-made Bots use this plugin. Their full configuration is in
 
 | Endpoint | Why |
 |---|---|
-| `https://mcp.open-finance.ai/mcp` | The MCP server. Every tool is annotated `readOnlyHint: true`. |
+| `https://mcp.open-finance.ai/mcp` | The MCP server. Tools that only read are annotated `readOnlyHint: true`. Tools that change something in Financy, or that draft or issue documents in a connected business system, are not. |
 | `https://auth.open-finance.ai` | OAuth 2.1 sign-in. The client registers itself via Dynamic Client Registration or a Client ID Metadata Document; no client secret ships in this plugin. |
 
 The plugin requests one OAuth scope, `mcp:read`. It cannot move money, create
-or change bank connections, or trigger a paid data refresh. The OAuth token
-stays with the Grok connector backend; the model never sees it.
+or change bank connections, or trigger a paid data refresh. It can fix
+transaction categories and manage automations in Financy; new automations and
+deletions always need your approval there. The OAuth token stays with the Grok connector backend; the model never sees it.
 
 This plugin contains no hooks, scripts, or executable code — only an MCP
 server URL and Markdown skills.
