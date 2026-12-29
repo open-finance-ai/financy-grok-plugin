@@ -1,7 +1,7 @@
 {
   "name": "financy",
   "version": "1.0.0",
-  "description": "Read-only access to your Israeli bank and credit-card data — balances, transactions and categories — via the hosted Financy MCP at mcp.open-finance.ai. Sign in with a Financy account on first connect.",
+  "description": "Your Israeli bank and credit-card data, with read-only bank access — balances, transactions and categories — via the hosted Financy MCP at mcp.open-finance.ai. Sign in with a Financy account on first connect.",
   "author": {
     "name": "Open Finance",
     "url": "https://github.com/open-finance-ai"
