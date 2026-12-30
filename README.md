@@ -48,8 +48,8 @@ Two ready-made Bots use this plugin. Their full configuration is in
 
 The plugin requests one OAuth scope, `mcp:read`. It cannot move money, create
 or change bank connections, or trigger a paid data refresh. It can fix
-transaction categories and manage automations in Financy; new automations and
-deletions always need your approval there. The OAuth token stays with the Grok connector backend; the model never sees it.
+transaction categories and manage automations in Financy; these changes run at
+once by default, and deleting an automation always needs your approval there. The OAuth token stays with the Grok connector backend; the model never sees it.
 
 This plugin contains no hooks, scripts, or executable code — only an MCP
 server URL and Markdown skills.
